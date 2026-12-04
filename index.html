@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* 全体の基本設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f6f9;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+        /* ヘッダー（ナビゲーション） */
+        header {
+            background: #1e293b;
+            color: #fff;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            font-weight: bold;
+        }
+
+            nav a:hover {
+                color: #fff;
+                text-decoration: none;
+            }
+
+        /* メインビジュアル（ヒーローエリア） */
+        .hero {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: #fff;
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+
+            .hero h2 {
+                font-size: 2.5rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+                opacity: 0.9;
+            }
+
+        /* 共通セクション設定 */
+        section {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        h3.section-title {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            display: inline-block;
+            padding-bottom: 0.3rem;
+        }
+
+        .section-header {
+            text-align: center;
+        }
+
+        /* 自己紹介（About） */
+        .about-box {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .skills {
+            margin-top: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #e2e8f0;
+            color: #1e293b;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        /* 作品一覧（Works） */
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            transition: transform 0.2s;
+        }
+
+            .work-card:hover {
+                transform: translateY(-4px);
+            }
+
+        .work-thumb {
+            width: 100%;
+            height: 180px;
+            background-color: #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #475569;
+            font-weight: bold;
+        }
+
+        .work-info {
+            padding: 1.2rem;
+        }
+
+            .work-info h4 {
+                font-size: 1.2rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .work-info p {
+                font-size: 0.95rem;
+                color: #555;
+                margin-bottom: 1rem;
+            }
+
+        /* フッター */
+        footer {
+            background: #1e293b;
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- トップバナー -->
+    <div class="hero">
+        <h2>あなたの名前 / ハンドルネーム</h2>
+        <p>Game Developer / Programmer / Creator</p>
+    </div>
+
+    <!-- 自己紹介 -->
+    <section id="about">
+        <div class="section-header">
+            <h3 class="section-title">About</h3>
+        </div>
+        <div class="about-box">
+            <p>ここに自己紹介文を入れます。どんなものを作っているか、何に興味があるかなどを簡潔にまとめましょう。</p>
+            <div class="skills">
+                <span class="skill-tag">Unity</span>
+                <span class="skill-tag">C#</span>
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">DirectX</span>
+                <span class="skill-tag">HTML / CSS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 制作実績 -->
+    <section id="works">
+        <div class="section-header">
+            <h3 class="section-title">Works</h3>
+        </div>
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <!-- 画像を使う場合は <img src="image.png" alt="作品1" style="width:100%; height:180px; object-fit:cover;"> に差し替え -->
+                <div class="work-thumb">No Image (640x360)</div>
+                <div class="work-info">
+                    <h4>作品タイトル 1</h4>
+                    <p>作品の概要や工夫したポイント、使用技術などを記載します。</p>
+                    <a href="#" target="_blank">GitHub / プレイ動画を見る →</a>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="work-card">
+                <div class="work-thumb">No Image (640x360)</div>
+                <div class="work-info">
+                    <h4>作品タイトル 2</h4>
+                    <p>作品の概要や工夫したポイント、使用技術などを記載します。</p>
+                    <a href="#" target="_blank">詳細を見る →</a>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="work-card">
+                <div class="work-thumb">No Image (640x360)</div>
+                <div class="work-info">
+                    <h4>作品タイトル 3</h4>
+                    <p>作品の概要や工夫したポイント、使用技術などを記載します。</p>
+                    <a href="#" target="_blank">詳細を見る →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 連絡先 -->
+    <section id="contact">
+        <div class="section-header">
+            <h3 class="section-title">Contact</h3>
+        </div>
+        <div class="about-box" style="text-align: center;">
+            <p>ご連絡はX（旧Twitter）のDM、または以下のリンクからお願いいたします。</p>
+            <p style="margin-top: 1rem;">
+                <a href="#" target="_blank">GitHub</a> /
+                <a href="#" target="_blank">X (Twitter)</a> /
+                <a href="mailto:example@example.com">Email</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
