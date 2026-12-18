@@ -1,5 +1,6 @@
 ﻿<!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,8 +12,12 @@
 
 <body>
 
-    <!-- ヘッダー -->
+    <!-- ========================================
+         ヘッダー・ナビゲーション
+    ======================================== -->
+
     <header>
+
         <h1>ADVENTURER'S GUILD</h1>
 
         <nav>
@@ -22,49 +27,226 @@
             <a href="#works">WORKS</a>
             <a href="#contact">CONTACT</a>
         </nav>
+
     </header>
 
-    <!-- HOME -->
-    <section id="home">
-        <h2>WELCOME TO MY PORTFOLIO</h2>
-        <h1>DEVELOPER NAME</h1>
-        <p>Game Developer / Programmer</p>
 
-        <a href="#about">START ADVENTURE</a>
-    </section>
+    <!-- ========================================
+         メインコンテンツ
+    ======================================== -->
 
-    <!-- ABOUT -->
-    <section id="about">
-        <h2>ABOUT ME</h2>
-        <p>白水颯也</p>
-    </section>
+    <main>
 
-    <!-- SKILLS -->
-    <section id="skills">
-        <h2>MY STATUS</h2>
-        <p>ここに使用できる技術を記入します。</p>
-    </section>
 
-    <!-- WORKS -->
-    <section id="works">
-        <h2>ADVENTURE LOG</h2>
-        <p>制作したゲーム一覧。</p>
-        <a href="https://github.com/Gurerteru/portfolio"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="github-button">
-            GitHub Repository
-        </a>
-    </section>
+        <!-- ========================================
+             HOME：冒険者ギルド
+        ======================================== -->
 
-    <!-- CONTACT -->
-    <section id="contact">
-        <h2>CONTACT</h2>
-        <p>連絡先</p>
-    </section>
+        <section id="home">
 
-    <!-- フッター -->
+            <!-- ギルドの看板 -->
+
+            <div class="guild-sign">
+                ADVENTURER'S GUILD
+            </div>
+
+
+            <!-- 冒険者登録カード -->
+
+            <div class="guild-card">
+
+                <p class="guild-kicker">
+                    WELCOME, ADVENTURER
+                </p>
+
+
+                <!-- キャラクターと紹介文 -->
+
+                <div class="guild-identity">
+
+                    <!-- キャラクターアイコン -->
+
+                    <div class="guild-avatar-frame">
+
+                        <img src="images/character-icon.png"
+                             alt="開発者キャラクターのアイコン">
+
+                    </div>
+
+
+                    <!-- 紹介文 -->
+
+                    <div class="guild-introduction">
+
+                        <h2>冒険者ギルドへようこそ</h2>
+
+                        <p class="guild-description">
+                            ここは、一人のゲーム開発者が冒険の記録を残す場所。
+                            これまでの制作実績やスキルを紹介します。
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 冒険者情報 -->
+
+                <div class="guild-profile">
+
+                    <div>
+                        <span>NAME</span>
+                        <strong>YOUR NAME</strong>
+                    </div>
+
+                    <div>
+                        <span>CLASS</span>
+                        <strong>GAME DEVELOPER</strong>
+                    </div>
+
+                    <div>
+                        <span>OCCUPATION</span>
+                        <strong>PROGRAMMER</strong>
+                    </div>
+
+                </div>
+
+
+                <!-- ABOUTへの移動ボタン -->
+
+                <a href="#about" class="guild-action">
+
+                    <span>冒険者情報を確認する</span>
+
+                    <span class="guild-action-arrow">➜</span>
+
+                </a>
+
+            </div>
+
+
+            <!-- HOME下部の文字 -->
+
+            <p class="guild-footnote">
+                YOUR NEXT ADVENTURE BEGINS HERE.
+            </p>
+
+        </section>
+
+
+
+        <!-- ========================================
+             ABOUT：自己紹介
+        ======================================== -->
+
+        <section id="about">
+
+            <h2>ABOUT ME</h2>
+
+            <p>
+                Name:白水颯也
+            </p>
+
+        </section>
+
+
+
+        <!-- ========================================
+             SKILLS：使用できる技術
+        ======================================== -->
+
+        <section id="skills">
+
+            <h2>MY STATUS</h2>
+
+            <p>
+                ここに使用できる技術を記入します。
+            </p>
+
+        </section>
+
+
+
+        <!-- ========================================
+             WORKS：制作実績
+        ======================================== -->
+
+        <section id="works">
+
+            <h2>ADVENTURE LOG</h2>
+
+            <p>
+                これまでに制作したゲーム一覧
+            </p>
+
+
+            <!-- 作品一覧 -->
+
+            <div class="works-grid">
+
+
+                <!-- 作品カード① -->
+
+                <article class="work-card">
+
+                    <!-- 画像・動画の掲載場所 -->
+
+                    <div class="work-media work-media-placeholder">
+                        GAME SCREENSHOT
+                    </div>
+
+
+                    <!-- 作品情報 -->
+
+                    <div class="work-details">
+
+                        <p class="work-category">
+                            GAME / UNITY
+                        </p>
+
+                        <h3>作品タイトル①</h3>
+
+                        <p>
+                            ここにゲームの概要や制作内容を記入します。
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 作品カード②などは、ここに追加 -->
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================================
+             CONTACT：連絡先
+        ======================================== -->
+
+        <section id="contact">
+
+            <h2>CONTACT</h2>
+
+            <p>
+                ここに連絡先を記入します。
+            </p>
+
+        </section>
+
+
+    </main>
+
+    <!-- ========================================
+         フッター
+    ======================================== -->
+
     <footer>
+
         <p>
             <a href="https://github.com/Gurerteru/portfolio"
                target="_blank"
@@ -73,8 +255,13 @@
                 このサイトのソースコードを見る
             </a>
         </p>
-        <p>&copy; 2026 Developer Portfolio</p>
+
+        <p>
+            &copy; 2026 Developer Portfolio
+        </p>
+
     </footer>
+
 
 </body>
 </html>
